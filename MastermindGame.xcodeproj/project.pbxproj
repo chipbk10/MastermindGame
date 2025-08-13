@@ -1,0 +1,566 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		696BE11C2E4C3B4B00194255 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 696BE0FD2E4C3B4900194255 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 696BE1042E4C3B4900194255;
+			remoteInfo = MastermindGame;
+		};
+		696BE1262E4C3B4B00194255 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 696BE0FD2E4C3B4900194255 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 696BE1042E4C3B4900194255;
+			remoteInfo = MastermindGame;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		696BE1052E4C3B4900194255 /* MastermindGame.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MastermindGame.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		696BE11B2E4C3B4B00194255 /* MastermindGameTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MastermindGameTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		696BE1252E4C3B4B00194255 /* MastermindGameUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MastermindGameUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		696BE12D2E4C3B4B00194255 /* Exceptions for "MastermindGame" folder in "MastermindGame" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 696BE1042E4C3B4900194255 /* MastermindGame */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		696BE1072E4C3B4900194255 /* MastermindGame */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				696BE12D2E4C3B4B00194255 /* Exceptions for "MastermindGame" folder in "MastermindGame" target */,
+			);
+			path = MastermindGame;
+			sourceTree = "<group>";
+		};
+		696BE11E2E4C3B4B00194255 /* MastermindGameTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MastermindGameTests;
+			sourceTree = "<group>";
+		};
+		696BE1282E4C3B4B00194255 /* MastermindGameUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = MastermindGameUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		696BE1022E4C3B4900194255 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		696BE1182E4C3B4B00194255 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		696BE1222E4C3B4B00194255 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		696BE0FC2E4C3B4900194255 = {
+			isa = PBXGroup;
+			children = (
+				696BE1072E4C3B4900194255 /* MastermindGame */,
+				696BE11E2E4C3B4B00194255 /* MastermindGameTests */,
+				696BE1282E4C3B4B00194255 /* MastermindGameUITests */,
+				696BE1062E4C3B4900194255 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		696BE1062E4C3B4900194255 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				696BE1052E4C3B4900194255 /* MastermindGame.app */,
+				696BE11B2E4C3B4B00194255 /* MastermindGameTests.xctest */,
+				696BE1252E4C3B4B00194255 /* MastermindGameUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		696BE1042E4C3B4900194255 /* MastermindGame */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 696BE12E2E4C3B4B00194255 /* Build configuration list for PBXNativeTarget "MastermindGame" */;
+			buildPhases = (
+				696BE1012E4C3B4900194255 /* Sources */,
+				696BE1022E4C3B4900194255 /* Frameworks */,
+				696BE1032E4C3B4900194255 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				696BE1072E4C3B4900194255 /* MastermindGame */,
+			);
+			name = MastermindGame;
+			packageProductDependencies = (
+			);
+			productName = MastermindGame;
+			productReference = 696BE1052E4C3B4900194255 /* MastermindGame.app */;
+			productType = "com.apple.product-type.application";
+		};
+		696BE11A2E4C3B4B00194255 /* MastermindGameTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 696BE1332E4C3B4B00194255 /* Build configuration list for PBXNativeTarget "MastermindGameTests" */;
+			buildPhases = (
+				696BE1172E4C3B4B00194255 /* Sources */,
+				696BE1182E4C3B4B00194255 /* Frameworks */,
+				696BE1192E4C3B4B00194255 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				696BE11D2E4C3B4B00194255 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				696BE11E2E4C3B4B00194255 /* MastermindGameTests */,
+			);
+			name = MastermindGameTests;
+			packageProductDependencies = (
+			);
+			productName = MastermindGameTests;
+			productReference = 696BE11B2E4C3B4B00194255 /* MastermindGameTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		696BE1242E4C3B4B00194255 /* MastermindGameUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 696BE1362E4C3B4B00194255 /* Build configuration list for PBXNativeTarget "MastermindGameUITests" */;
+			buildPhases = (
+				696BE1212E4C3B4B00194255 /* Sources */,
+				696BE1222E4C3B4B00194255 /* Frameworks */,
+				696BE1232E4C3B4B00194255 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				696BE1272E4C3B4B00194255 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				696BE1282E4C3B4B00194255 /* MastermindGameUITests */,
+			);
+			name = MastermindGameUITests;
+			packageProductDependencies = (
+			);
+			productName = MastermindGameUITests;
+			productReference = 696BE1252E4C3B4B00194255 /* MastermindGameUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		696BE0FD2E4C3B4900194255 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					696BE1042E4C3B4900194255 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					696BE11A2E4C3B4B00194255 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 696BE1042E4C3B4900194255;
+					};
+					696BE1242E4C3B4B00194255 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 696BE1042E4C3B4900194255;
+					};
+				};
+			};
+			buildConfigurationList = 696BE1002E4C3B4900194255 /* Build configuration list for PBXProject "MastermindGame" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 696BE0FC2E4C3B4900194255;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 696BE1062E4C3B4900194255 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				696BE1042E4C3B4900194255 /* MastermindGame */,
+				696BE11A2E4C3B4B00194255 /* MastermindGameTests */,
+				696BE1242E4C3B4B00194255 /* MastermindGameUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		696BE1032E4C3B4900194255 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		696BE1192E4C3B4B00194255 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		696BE1232E4C3B4B00194255 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		696BE1012E4C3B4900194255 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		696BE1172E4C3B4B00194255 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		696BE1212E4C3B4B00194255 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		696BE11D2E4C3B4B00194255 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 696BE1042E4C3B4900194255 /* MastermindGame */;
+			targetProxy = 696BE11C2E4C3B4B00194255 /* PBXContainerItemProxy */;
+		};
+		696BE1272E4C3B4B00194255 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 696BE1042E4C3B4900194255 /* MastermindGame */;
+			targetProxy = 696BE1262E4C3B4B00194255 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		696BE12F2E4C3B4B00194255 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MastermindGame/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = chipbk10.MastermindGame;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		696BE1302E4C3B4B00194255 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MastermindGame/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = chipbk10.MastermindGame;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		696BE1312E4C3B4B00194255 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		696BE1322E4C3B4B00194255 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		696BE1342E4C3B4B00194255 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = chipbk10.MastermindGameTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MastermindGame.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MastermindGame";
+			};
+			name = Debug;
+		};
+		696BE1352E4C3B4B00194255 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = chipbk10.MastermindGameTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MastermindGame.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MastermindGame";
+			};
+			name = Release;
+		};
+		696BE1372E4C3B4B00194255 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = chipbk10.MastermindGameUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MastermindGame;
+			};
+			name = Debug;
+		};
+		696BE1382E4C3B4B00194255 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = chipbk10.MastermindGameUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MastermindGame;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		696BE1002E4C3B4900194255 /* Build configuration list for PBXProject "MastermindGame" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				696BE1312E4C3B4B00194255 /* Debug */,
+				696BE1322E4C3B4B00194255 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		696BE12E2E4C3B4B00194255 /* Build configuration list for PBXNativeTarget "MastermindGame" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				696BE12F2E4C3B4B00194255 /* Debug */,
+				696BE1302E4C3B4B00194255 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		696BE1332E4C3B4B00194255 /* Build configuration list for PBXNativeTarget "MastermindGameTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				696BE1342E4C3B4B00194255 /* Debug */,
+				696BE1352E4C3B4B00194255 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		696BE1362E4C3B4B00194255 /* Build configuration list for PBXNativeTarget "MastermindGameUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				696BE1372E4C3B4B00194255 /* Debug */,
+				696BE1382E4C3B4B00194255 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 696BE0FD2E4C3B4900194255 /* Project object */;
+}
