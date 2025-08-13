@@ -78,6 +78,7 @@ final class GameViewModel: ObservableObject {
     
     private func startTimer() {
         remainingTime = Constants.timeout
+        scheduler.invalidate()
         scheduler.schedule(withTimeInterval: 1.0, repeats: true) { [weak self] in
             guard let self else { return }
             
